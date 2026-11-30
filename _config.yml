@@ -1,0 +1,59 @@
+# Site settings
+# These values are available in the templates as {{ site.title }}, {{ site.email }}, etc.
+#
+# This file is NOT reloaded automatically by 'bundle exec jekyll serve'.
+# If you change it, restart the server.
+title: Saleem Ibrahim
+tagline: Learning to ask better questions
+email: saleemibramza@gmail.com
+github_username: SaleemIbrahim1212
+description: Saleem Ibrahim is an M.Sc. student in machine learning at the Université de Montréal and Mila. He studies how intelligent systems gather information, reason under uncertainty and learn from multimodal data.
+author: Saleem Ibrahim
+# Change this if you use a custom domain or a different host
+url: https://saleemibrahim1212.github.io
+favicon: /assets/images/favicon.png
+
+# To offer a PDF of your CV on the CV page, save it as assets/pdf/cv.pdf
+# and uncomment the next line.
+# cv_pdf: /assets/pdf/cv.pdf
+
+# Reading Files
+include:
+  - _pages
+
+# Files that should not be published
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+
+# Collections
+collections:
+  news:
+    output: true
+    permalink: /:collection/:path/
+  projects:
+    output: true
+    permalink: /:collection/:path/
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "news"
+    values:
+      layout: "page"
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: "page"
+
+# Build settings
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+  - jekyll-redirect-from

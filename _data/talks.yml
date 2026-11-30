@@ -1,0 +1,14 @@
+# Talks shown at the bottom of the Publications page.
+#
+# Replace the empty list below with entries like this one.
+# link, video and slides are optional.
+#
+# - title: Title of the talk
+#   year: 2027
+#   month: January
+#   where: Name of the event or group
+#   city: Montréal
+#   country: Canada
+#   link: https://example.org/event
+#   slides: https://example.org/slides.pdf
+[]

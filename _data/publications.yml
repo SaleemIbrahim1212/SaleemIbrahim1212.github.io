@@ -1,0 +1,23 @@
+# Publications shown on the Publications page, in the order listed here
+# (put the newest first).
+#
+# Replace the empty list below with entries like this one.
+# Only title, authors, venue and year are needed; the rest is optional.
+#
+# - id: short-unique-id
+#   status: published
+#   title: "Title of the paper"
+#   authors:
+#     - Saleem Ibrahim
+#     - Second Author
+#   venue: Name of the conference, workshop or journal
+#   venue_acronym: ACRONYM
+#   year: 2027
+#   url: https://arxiv.org/abs/0000.00000
+#   arxiv: https://arxiv.org/abs/0000.00000
+#   openreview: https://openreview.net/forum?id=XXXXXXXX
+#   code: https://github.com/SaleemIbrahim1212/repository
+#   tags:
+#     - tag: Workshop
+#     - tag: Oral
+[]

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Placeholder for a photo of Saleem Ibrahim">
+  <!-- Placeholder portrait. Replace with your own photo (square, about 600x600)
+       and update the "image" line at the top of index.md. -->
+  <rect width="600" height="600" fill="#eef1f6"/>
+  <circle cx="300" cy="300" r="210" fill="#2b3a55"/>
+  <circle cx="300" cy="300" r="210" fill="none" stroke="#00d1b2" stroke-width="10"/>
+  <text x="300" y="352" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="150" font-weight="700" fill="#ffffff" letter-spacing="4">SI</text>
+</svg>

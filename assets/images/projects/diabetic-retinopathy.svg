@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Illustration: a retinal fundus image and a five-level severity scale">
+  <defs>
+    <radialGradient id="fundus" cx="42%" cy="46%" r="62%">
+      <stop offset="0" stop-color="#f2a65a"/>
+      <stop offset="0.7" stop-color="#d9713c"/>
+      <stop offset="1" stop-color="#a8482b"/>
+    </radialGradient>
+    <clipPath id="eye"><circle cx="210" cy="200" r="150"/></clipPath>
+  </defs>
+  <rect width="600" height="400" fill="#eef1f6"/>
+
+  <!-- fundus -->
+  <circle cx="210" cy="200" r="150" fill="url(#fundus)" stroke="#2b3a55" stroke-width="4"/>
+  <g clip-path="url(#eye)">
+    <!-- blood vessels branching out of the optic disc -->
+    <g fill="none" stroke="#8c2f24" stroke-linecap="round">
+      <path d="M272 192 C240 150 200 120 130 96" stroke-width="6"/>
+      <path d="M272 208 C236 250 196 282 124 304" stroke-width="6"/>
+      <path d="M214 136 C196 110 180 84 172 52" stroke-width="3.5"/>
+      <path d="M176 114 C150 118 116 132 84 160" stroke-width="3.5"/>
+      <path d="M210 266 C194 292 180 318 174 348" stroke-width="3.5"/>
+      <path d="M170 290 C144 284 112 268 82 240" stroke-width="3.5"/>
+      <path d="M288 184 C306 150 318 116 318 84" stroke-width="4"/>
+      <path d="M288 216 C306 250 318 284 318 318" stroke-width="4"/>
+      <path d="M246 164 C220 172 190 176 150 172" stroke-width="2.5"/>
+      <path d="M246 236 C220 228 190 224 150 228" stroke-width="2.5"/>
+    </g>
+    <!-- macula -->
+    <circle cx="150" cy="200" r="24" fill="#a8482b" fill-opacity="0.55"/>
+    <!-- optic disc -->
+    <circle cx="282" cy="200" r="26" fill="#fbe3b0" stroke="#e9b872" stroke-width="3"/>
+    <!-- lesions -->
+    <g fill="#6f1d1b">
+      <circle cx="128" cy="140" r="4"/><circle cx="196" cy="246" r="3.5"/>
+      <circle cx="112" cy="252" r="4"/><circle cx="230" cy="108" r="3"/>
+    </g>
+    <g fill="#fff1c9">
+      <circle cx="170" cy="150" r="3"/><circle cx="182" cy="158" r="2.5"/><circle cx="134" cy="232" r="3"/>
+    </g>
+  </g>
+
+  <!-- five severity levels, from No DR to Proliferative DR -->
+  <g stroke="#2b3a55" stroke-width="3">
+    <rect x="420" y="60" width="120" height="44" rx="8" fill="#ffffff"/>
+    <rect x="420" y="119" width="120" height="44" rx="8" fill="#c9f2ea"/>
+    <rect x="420" y="178" width="120" height="44" rx="8" fill="#7fe3d2"/>
+    <rect x="420" y="237" width="120" height="44" rx="8" fill="#00d1b2"/>
+    <rect x="420" y="296" width="120" height="44" rx="8" fill="#008f7a"/>
+  </g>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#2b3a55">
+    <text x="480" y="90">0</text>
+    <text x="480" y="149">1</text>
+    <text x="480" y="208">2</text>
+    <text x="480" y="267">3</text>
+    <text x="480" y="326" fill="#ffffff">4</text>
+  </g>
+  <!-- arrow from the image to the predicted level -->
+  <g stroke="#2b3a55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="374" y1="200" x2="404" y2="200"/>
+    <path d="M396 192 l8 8 l-8 8"/>
+  </g>
+</svg>

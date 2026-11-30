@@ -1,0 +1,29 @@
+# Icons shown at the right of the top bar.
+# Icon names come from https://fontawesome.com/ (source: fa)
+# and https://jpswalsh.github.io/academicons/ (source: ai).
+- name: GitHub
+  link: https://github.com/SaleemIbrahim1212
+  icon:
+    source: fa
+    name: fa-github
+    type: fab
+- name: LinkedIn
+  link: https://www.linkedin.com/in/saleem-ibrahim-0162a8121/
+  icon:
+    source: fa
+    name: fa-linkedin
+    type: fab
+- name: Email
+  link: mailto:saleemibramza@gmail.com
+  icon:
+    source: fa
+    name: fa-at
+    type: fas
+
+# Add your Google Scholar profile here once you have one.
+# - name: Google Scholar
+#   link: https://scholar.google.com/citations?user=YOUR_ID
+#   icon:
+#     source: ai
+#     name: ai-google-scholar
+#     type: ai
