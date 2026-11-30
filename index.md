@@ -1,7 +1,7 @@
 ---
 layout: home
 title: Home
-image: /assets/images/saleem-placeholder.svg
+image: /assets/images/saleem.jpg
 show_news: false
 ---
 _Learning to ask better questions._
