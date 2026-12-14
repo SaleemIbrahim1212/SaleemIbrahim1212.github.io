@@ -4,7 +4,7 @@ title: Home
 image: /assets/images/saleem.jpg
 show_news: false
 ---
-_Learning to ask better questions._
+_AI researcher_
 
 #### Brief academic bio
 I am an M.Sc. student in computer science, specializing in machine learning, at the [Université de Montréal](https://diro.umontreal.ca) and [Mila](https://mila.quebec), the Quebec Artificial Intelligence Institute, in Montréal. Since May 2026, I have also been a research intern at WatchOut / Adonite, where I work on diagnostic systems that reason through conversation. Before moving to Montréal, I completed an Honours B.Sc. with a double major in Computer Science and Psychology at [Wilfrid Laurier University](https://www.wlu.ca) and worked as a product analyst at [D2L](https://www.d2l.com).

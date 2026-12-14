@@ -1,7 +1,7 @@
 # Publications shown on the Publications page, in the order listed here
 # (put the newest first).
 #
-# Replace the empty list below with entries like this one.
+# Add entries like this one below the comments.
 # Only title, authors, venue and year are needed; the rest is optional.
 #
 # - id: short-unique-id
@@ -20,4 +20,17 @@
 #   tags:
 #     - tag: Workshop
 #     - tag: Oral
-[]
+
+- id: active-program-diagnosis
+  status: accepted
+  title: "Active Program Diagnosis: Black-Box Rule Discovery via Bayesian Design"
+  authors:
+    - Saleem Ibrahim
+    - Ye Yuan
+    - Antoine Clavaud
+  venue: "NeSy-FM Workshop at AAAI 2027: Neuro-Symbolic AI in Large Foundation Models"
+  year: 2027
+  url: https://openreview.net/forum?id=fgKx5v1zMI
+  openreview: https://openreview.net/forum?id=fgKx5v1zMI
+  tags:
+    - tag: Workshop

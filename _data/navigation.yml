@@ -1,4 +1,6 @@
 # Links shown in the top bar, in this order.
+- name: Publications
+  link: /publications.html
 - name: Projects
   link: /projects.html
 - name: CV
@@ -8,8 +10,6 @@
 
 # These pages already exist but are empty for now.
 # Uncomment an entry once it has content.
-# - name: Publications
-#   link: /publications.html
 # - name: Blog
 #   link: /blog.html
 # - name: News
